@@ -1,0 +1,5 @@
+import { LegalDocument } from "../LegalDocument";
+
+export default function DisclaimerPage() {
+  return <LegalDocument title="Research Disclaimer" summary="Foxymojo Invest AI is designed to explain evidence—not to tell a person what to buy, sell or hold."><h2>Not personalised advice</h2><p>Scores, rankings, charts and explanations are general research tools. They do not consider a user’s objectives, financial position, experience, tax position or risk tolerance.</p><h2>No performance promise</h2><p>Historical observations, simulated data and research factors do not guarantee future outcomes. Data can be incomplete, delayed or inaccurate.</p><h2>Independent verification</h2><p>Users should verify source data and obtain appropriately licensed professional advice before making financial decisions.</p><h2>Commercial launch gate</h2><p>Public paid access and live market-data display must remain disabled until Foxymojo has the required data permissions and regulatory review.</p></LegalDocument>;
+}
